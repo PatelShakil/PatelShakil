@@ -9,7 +9,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/patelshakil95)
 
 🎓 **M.Sc. ICT @ VNSGU** | 📍 **Surat, Gujarat, India**  
-🏆 **Young Developer 2024 Winner** | 💼 **Founder @ Tech Savvy Solution**
+🏆 **Young Developer 2024 Winner** 
 
 </div>
 
@@ -144,19 +144,6 @@ tech_philosophy: "Build for scale, design for humans, deploy with confidence"
 
 **Tech**: Laravel, React.js, MySQL, Jetpack Compose, REST APIs
 
----
-
-### 🌱 [**KP CSR Management Portal**](https://admin.kpgroup.co)
-> **CSR compliance system for NGO fund management**
-
-- 💰 Milestone-based fund disbursement
-- 📍 Geo-tagging for field verification
-- 📊 Live project tracking dashboards
-- 👥 Vendor and NGO management
-- 📑 Compliance documentation system
-- 📈 Real-time analytics and reporting
-
-**Tech**: Laravel, React.js, MySQL, Google Maps API, RESTful APIs
 
 ---
 
@@ -237,19 +224,19 @@ tech_philosophy: "Build for scale, design for humans, deploy with confidence"
 
 ## 💼 Professional Experience
 
-### 🚀 **Founder & Lead Developer** @ Tech Savvy Solution
-*2022 - Present*
+### 🚀 **AI-Enabled Software Developer** @ Dreamy
+*July,2026 - Present*
 - 🏗️ Building enterprise SaaS platforms and mobile applications
-- 👨‍🏫 Conducting technical workshops on modern development practices
-- 🤝 Delivering custom software solutions for government and private sectors
-- 📈 Successfully deployed 5+ production systems serving 10,000+ users
+- 👨‍🏫 Researching on modern development practices
+- 🤝 Delivering custom software solutions for private sectors
+- 📈 Successfully deployed 6+ production systems serving thousands of users
 
 ---
 
 ## 🎓 Education
 
 **M.Sc. in Information & Communication Technology**  
-*Veer Narmad South Gujarat University (VNSGU)* | 2024 - 2026
+*Veer Narmad South Gujarat University (VNSGU)* | 2024 - 2026 | Gold Medalist
 
 **BCA (Bachelor of Computer Applications)**  
 *Veer Narmad South Gujarat University (VNSGU)* | 2021 - 2024
